@@ -30,7 +30,7 @@ export const AI_NOT_CONFIGURED_MESSAGE =
   'AI is not configured. Add AI_API_KEY to server/.env and restart the server.';
 
 const GEMINI_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
-const REQUEST_TIMEOUT_MS = 60_000;
+const REQUEST_TIMEOUT_MS = 120_000;
 const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
 
 /**
